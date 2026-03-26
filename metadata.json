@@ -1,0 +1,5 @@
+{
+  "name": "Simulador do Sistema Solar 3D",
+  "description": "Um simulador interativo em 3D do Sistema Solar com planetas, anéis e cinturas de asteroides.",
+  "requestFramePermissions": []
+}
